@@ -1,10 +1,11 @@
 ### 👋 Hi there, I am 👨🏻‍💼{Wyatt, Data Analyst}.
 
 
-- 🎯 Interesting: **e-Commerce, Contents, Travel, Telecomm**
+- 🎯 Interesting: **Tech, UX, AI**
   
 - 💼 Experience:
-  - LG U+, CDO Dept, **BigData Planning** (Full-Time), **Present** (2021.11 ~ )
+  - LG U+, CSO Dept, **Tech Partnership** (Full-Time), **Present** (2024.07 ~ )
+  - LG U+, CDO Dept, **BigData Planning** (Full-Time), **2 years 7 months** (2021.12 ~ 2024.06)
   - KT, Customer Dept, **Marketing Manager** (Full-Time), **3 years 1 month** (2017.01 ~ 2020.02)
   - LG U+, Personal Service Dept, **Channel Manager** (Intern), **2 months** (2016.07 ~ 2016.08)
 
