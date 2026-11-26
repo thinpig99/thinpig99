@@ -9,6 +9,7 @@
   - LG U+, Personal Service Dept, **Channel Manager** (Intern), **2 months** (2016.07 ~ 2016.08)
 
 - 🎒 Education:
+  - Master's Degree, **LG MBA**, LG Academy, 1 years (2026.03 ~ 2026.10)
   - Master's Degree, **Individual Convergence; Data Analytics**, Yonsei Graduate School of Information, 2 years (2020.03 ~ 2022.02)
   - Bachelor's degree, **Communication**, Chonnam National University, 6 years 6 months (2009.03 ~ 2016.08)
 
@@ -25,7 +26,7 @@
 - 📊 Paper:
   - **An Analysis of Key Elements for FinTech Companies Based on Text Mining: From the User’s Review**. The Journal of Information Systems, 29(4), 137-151. (2020).
   
-- 🛠️ Skill Tag: Python, pandas, sklearn, Oracle, SQL Server, MariaDB, Tableau
+- 🛠️ Skill Tag: ~Python, pandas, sklearn, Oracle, SQL Server, MariaDB, Tableau~
 
 - 📫 Contact: thinpig99@gmail.com
 
